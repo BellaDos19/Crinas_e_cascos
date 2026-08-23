@@ -1,0 +1,44 @@
+body{
+   background-image: url(IMAGENS/1000258772.png);
+    background-size: cover;
+ background-repeat: no-repeat;
+    max-width: 700px;
+max-width: 700px;
+ margin-top: 50px;
+margin-left: 300px;
+}
+
+
+h1 {
+max-width: 800px;
+ margin-top: 50px;
+margin-left: 50px;
+margin-bottom: 1px;
+color: #332D1A;
+    font-family:  Arial, sans-serif;
+}
+
+h2 {
+max-width: 700px;
+margin-left: 300px; 
+}
+
+p {
+  font-size: 20px;
+    width: 700px;
+    margin-top: 20px;
+    margin-left: 300px;
+   
+}
+
+.descri {
+    font-size: 20px;
+    width: 700px;
+margin-left: 300px;
+}
+
+.bio {
+    color: #332D1A;
+    font-family: 'Lucida Sans', Arial, sans-serif;
+}
+

@@ -2,18 +2,12 @@ body{
    background-image: url(IMAGENS/1000258772.png);
     background-size: cover;
  background-repeat: no-repeat;
-    max-width: 700px;
-max-width: 700px;
- margin-top: 50px;
-margin-left: 300px;
 }
 
 
 h1 {
-max-width: 800px;
- margin-top: 50px;
-margin-left: 50px;
-margin-bottom: 1px;
+    margin-top: 60px;
+margin-left: 300px;
 color: #332D1A;
     font-family:  Arial, sans-serif;
 }
@@ -21,6 +15,8 @@ color: #332D1A;
 h2 {
 max-width: 700px;
 margin-left: 300px; 
+color: #332D1A;
+font-style: oblique;
 }
 
 p {
@@ -39,6 +35,17 @@ margin-left: 300px;
 
 .bio {
     color: #332D1A;
+     font-size: 20px;
+    width: 700px;
+    margin-top: 20px;
+    margin-left: 300px;
+   
     font-family: 'Lucida Sans', Arial, sans-serif;
 }
 
+a {
+    font-family: 'Arial Narrow Bold', sans-serif;
+ color: #491212 ;
+    text-align: center;
+   margin-left: 300px;
+}

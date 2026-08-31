@@ -11,7 +11,7 @@ body{
 }
 
 header{
-    margin-top: 120px;
+    margin-top: 110px;
 }
 
 head {
@@ -21,7 +21,6 @@ head {
 
 h1 {
 max-width: 700px;
- margin: 0 auto;
  color: #461615;
 }
 
@@ -36,11 +35,39 @@ text-align: center;
 
 a {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
- color: #38421f ;
+ color: #cceb7e ;
     text-align: center;
  margin-right: 10;
 }
 
 .esquerda {
     text-align:end;
+}
+
+lista-cavalos {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 10px;
+}
+
+.item-cavalo {
+    display: flex;
+    align-items: left;
+    gap: 18px;
+    min-height: 100px;
+}
+
+.item-cavalo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.item-cavalo a {
+    flex: 1;
+    text-align: left;
+    margin: 0;
 }
